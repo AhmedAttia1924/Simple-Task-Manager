@@ -1,0 +1,21 @@
+# Visual Studio build output
+.vs/
+x64/
+Win32/
+Debug/
+Release/
+*.obj
+*.pdb
+*.ilk
+*.idb
+*.tlog
+*.log
+*.user
+*.suo
+*.VC.db
+*.VC.opendb
+
+# Compiled programs (build them from the source)
+build-gcc/
+*.exe
+*.dll
